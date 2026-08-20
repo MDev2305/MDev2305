@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>🤖 Building AI/ML-powered projects and modern web experiences  <br>🎨 Passionate about UI/UX design and human-centered interfaces  <br>🌱 Exploring intelligent systems, frontend development, and creative technology  <br>🚀 Creating solutions that combine functionality, usability, and innovation  <br>🤝 Open to collaborations, internships, and impactful tech projects  <br>⚡ Interested in the intersection of AI and design
+<br>🤖 Building AI/ML-powered projects  <br>🎨 Passionate about UI/UX design and human-centered interfaces  <br>🌱 Exploring intelligent systems, frontend development, and creative technology  <br>🚀 Creating solutions that combine functionality, usability, and innovation 
 
 
 ## 🌐 Socials:
